@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <title>Nova3D Character Studio — 3D &amp; Cartoon Character Creator</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #080c18;
+        --panel: #10172b;
+        --card: #151e36;
+        --border: rgba(126, 179, 255, 0.2);
+        --text: #eef3ff;
+        --muted: #9eb0d1;
+        --accent: #4be7ff;
+        --gold: #ffd36b;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: radial-gradient(
+          circle at 20% 0%,
+          #162347 0%,
+          var(--bg) 55%
+        );
+        color: var(--text);
+        font-family:
+          "Inter",
+          system-ui,
+          -apple-system,
+          sans-serif;
+        line-height: 1.6;
+      }
+      header {
+        padding: 48px max(20px, calc((100vw - 1120px) / 2)) 36px;
+        border-bottom: 1px solid var(--border);
+        background: linear-gradient(
+          135deg,
+          rgba(75, 231, 255, 0.08),
+          rgba(255, 211, 107, 0.05)
+        );
+      }
+      .eyebrow {
+        color: var(--accent);
+        letter-spacing: 0.14em;
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+      h1 {
+        font-size: clamp(30px, 5vw, 52px);
+        margin: 10px 0 12px;
+        line-height: 1.15;
+      }
+      header p {
+        color: var(--muted);
+        max-width: 720px;
+        font-size: 16px;
+        margin: 0;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 24px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+        padding: 13px 22px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #2563eb, #0ea5e9);
+        color: #fff;
+        font-weight: 600;
+        box-shadow: 0 8px 24px rgba(14, 165, 233, 0.25);
+      }
+      .btn.cartoon {
+        background: linear-gradient(135deg, #d97706, #f59e0b);
+        color: #0b1020;
+        box-shadow: 0 8px 24px rgba(245, 158, 11, 0.25);
+      }
+      .btn.secondary {
+        background: var(--card);
+        border: 1px solid var(--border);
+        color: var(--text);
+        box-shadow: none;
+      }
+      main {
+        max-width: 1120px;
+        margin: auto;
+        padding: 32px 20px 48px;
+      }
+      h2 {
+        font-size: 22px;
+        margin: 0 0 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+        margin-bottom: 28px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 20px;
+      }
+      .card h3 {
+        margin: 0 0 8px;
+        color: var(--gold);
+        font-size: 16px;
+      }
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      footer {
+        text-align: center;
+        color: var(--muted);
+        padding: 24px;
+        font-size: 13px;
+        border-top: 1px solid var(--border);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="eyebrow">NOVA3D · CHARACTER STUDIO</div>
+      <h1>Create 3D Humans &amp; Cartoon Companions</h1>
+      <p>
+        Design rigged 3D characters, stylized cartoon desktop companions,
+        custom outfits, accessories, and 248+ animations directly in your
+        browser. Export ready-to-use GLB, FBX, OBJ, or companion JSON assets.
+      </p>
+      <div class="actions">
+        <a class="btn" href="./editor/">Open 3D Character Editor ↗</a>
+        <a class="btn cartoon" href="./cartoon-studio/"
+          >Open Cartoon Companion Studio ↗</a
+        >
+        <a class="btn secondary" href="./studio/">3D Film Studio</a>
+        <a class="btn secondary" href="./play/">Play Runtime</a>
+      </div>
+    </header>
+    <main>
+      <h2>Studio Capabilities</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>01 · 3D Human &amp; Morph Engine</h3>
+          <p>
+            Full-body and facial morph sliders, skin and eye materials,
+            hairstyles, rigging, and game-ready LOD export.
+          </p>
+        </article>
+        <article class="card">
+          <h3>02 · Cartoon Companion Studio</h3>
+          <p>
+            Build non-human chibi companions like the Mini-Lantern Spirit,
+            Butler-Bot, Cloud Sprite, and Astro-Owl with live animations.
+          </p>
+        </article>
+        <article class="card">
+          <h3>03 · Outfits &amp; Accessories</h3>
+          <p>
+            Traditional &amp; modern attire, capes, jewelry, headgear, props, and
+            custom color tinting.
+          </p>
+        </article>
+        <article class="card">
+          <h3>04 · 248+ Animation Clips</h3>
+          <p>
+            Idle, locomotion, listening, speaking, working, emotes, and custom
+            root-motion controls with speed adjustment.
+          </p>
+        </article>
+        <article class="card">
+          <h3>05 · AI &amp; OpenSky Ready</h3>
+          <p>
+            Export characters and animation configs directly for desktop AI
+            assistants, web apps, and game engines.
+          </p>
+        </article>
+        <article class="card">
+          <h3>06 · Multi-Format Export</h3>
+          <p>
+            Download rigged GLB, FBX, OBJ, or lightweight SVG/JSON companion
+            bundles with zero server dependency.
+          </p>
+        </article>
+      </div>
+    </main>
+    <footer>
+      Nova3D Character Studio · Published at neeshant3dcharacter.neeshant.in
+    </footer>
+  </body>
+</html>

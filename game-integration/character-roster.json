@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "project": "Nova3D",
+  "source": "English Character Studio compressed.pdf",
+  "source_pages": 23,
+  "usage": "Visual reference index only. These entries are not completed 3D meshes.",
+  "content_rules": "Treat all depicted people as fictional adults. Adapt outfits as non-explicit, game-appropriate Indian clothing. Do not reproduce nudity or explicit sexual anatomy.",
+  "entries": [
+    {
+      "id": "ref-p01",
+      "page": 1,
+      "group": "solo",
+      "look": "English Character Studio Bangles, English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p02",
+      "page": 2,
+      "group": "solo",
+      "look": "English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p03",
+      "page": 3,
+      "group": "solo",
+      "look": "Purple traditional drape with ornate necklace and floral bun",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p04",
+      "page": 4,
+      "group": "solo",
+      "look": "Ivory-gold embroidered lehenga-inspired set with veil and layered jewelry",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p05",
+      "page": 5,
+      "group": "solo",
+      "look": "English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p06",
+      "page": 6,
+      "group": "solo",
+      "look": "Ivory-silver embroidered dupatta with traditional jewelry",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p07",
+      "page": 7,
+      "group": "solo",
+      "look": "English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p08",
+      "page": 8,
+      "group": "solo",
+      "look": "English Character Studio Bangles, English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p09",
+      "page": 9,
+      "group": "solo",
+      "look": "English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p10",
+      "page": 10,
+      "group": "solo",
+      "look": "English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p11-a",
+      "page": 11,
+      "group": "pair",
+      "look": "Cream dhoti/angavastram-inspired attire with minimal jewelry",
+      "target": "adult_masculine"
+    },
+    {
+      "id": "ref-p11-b",
+      "page": 11,
+      "group": "pair",
+      "look": "English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p12",
+      "page": 12,
+      "group": "solo",
+      "look": "Emerald-green and gold royal lehenga-inspired attire",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p13",
+      "page": 13,
+      "group": "solo",
+      "look": "Deep green-gold embroidered traditional attire with dupatta",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p14-a",
+      "page": 14,
+      "group": "trio",
+      "look": "Maroon traditional set with long hair and jewelry",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p14-b",
+      "page": 14,
+      "group": "trio",
+      "look": "Maroon dhoti-inspired attire with waistband",
+      "target": "adult_masculine"
+    },
+    {
+      "id": "ref-p14-c",
+      "page": 14,
+      "group": "trio",
+      "look": "Blue traditional set with silver-blue jewelry",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p15-a",
+      "page": 15,
+      "group": "trio",
+      "look": "English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p15-b",
+      "page": 15,
+      "group": "trio",
+      "look": "English Character Studio ",
+      "target": "adult_masculine"
+    },
+    {
+      "id": "ref-p15-c",
+      "page": 15,
+      "group": "trio",
+      "look": "Blue traditional women attire English Character Studio matching English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p16",
+      "page": 16,
+      "group": "solo",
+      "look": "Ivory-silver evening attire with fine embroidery and floral hairstyle",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p17",
+      "page": 17,
+      "group": "solo",
+      "look": "English Character Studio Bangles English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p18",
+      "page": 18,
+      "group": "solo",
+      "look": "English Character Studio matching English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p19-a",
+      "page": 19,
+      "group": "pair",
+      "look": "English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p19-b",
+      "page": 19,
+      "group": "pair",
+      "look": "Cream kurta with maroon embroidered shawl and instrument prop",
+      "target": "adult_masculine"
+    },
+    {
+      "id": "ref-p20",
+      "page": 20,
+      "group": "solo",
+      "look": "English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p21",
+      "page": 21,
+      "group": "solo",
+      "look": "English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p22-a",
+      "page": 22,
+      "group": "trio",
+      "look": "English Character Studio ",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p22-b",
+      "page": 22,
+      "group": "trio",
+      "look": "English Character Studio ",
+      "target": "adult_masculine"
+    },
+    {
+      "id": "ref-p22-c",
+      "page": 22,
+      "group": "trio",
+      "look": "Blue traditional women attire",
+      "target": "adult_feminine"
+    },
+    {
+      "id": "ref-p23",
+      "page": 23,
+      "group": "solo",
+      "look": "English Character Studio Bangles English Character Studio ",
+      "target": "adult_feminine"
+    }
+  ],
+  "pipeline": {
+    "model_format": "GLB",
+    "rig": "humanoid",
+    "required_per_character": [
+      "unique_mesh_or_distinct_morph_state",
+      "materials",
+      "clothing_meshes",
+      "hair",
+      "accessory_meshes",
+      "humanoid_rig",
+      "thumbnail",
+      "source_page_id"
+    ],
+    "status": "reference_catalog_only",
+    "next_step": "Create and validate individual clothed GLB assets, then import them into the Godot game project."
+  }
+}
